@@ -1,4 +1,6 @@
-# HR Assistant Bot
+# custom-chatgpt-chatbot
+
+## HR Assistant Bot
 
 AI-powered chat interface for answering company HR policy questions using OpenAI API and Jupyter Widgets.
 
@@ -44,4 +46,3 @@ AI-powered chat interface for answering company HR policy questions using OpenAI
 - openai==1.63.0
 - ipywidgets==8.1.3
 - OpenAI API key
-# custom-chatgpt-chatbot
